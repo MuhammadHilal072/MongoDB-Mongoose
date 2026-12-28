@@ -1,13 +1,22 @@
 {
   "name": "relationships-in-mongodb",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Mongoose relationship practice: embedded subdocuments, ObjectId references with populate, and pre/post middleware.",
+  "main": "Models/user.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "customer": "node Models/customer.js",
+    "posts": "node Models/posts.js",
+    "user": "node Models/user.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "mongodb",
+    "mongoose",
+    "nodejs",
+    "relationships",
+    "populate",
+    "middleware"
+  ],
+  "author": "Muhammad Hilal",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
