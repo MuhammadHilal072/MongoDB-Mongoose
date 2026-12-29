@@ -1,13 +1,21 @@
 {
-  "name": "mongoexpress",
+  "name": "mongo-express-chat-app",
   "version": "1.0.0",
-  "description": "",
+  "description": "A small Express and Mongoose chat app with EJS views, seed data, and custom error handling, backed by a local MongoDB database.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "seed": "node init.js",
+    "start": "node index.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "mongodb",
+    "mongoose",
+    "express",
+    "ejs",
+    "nodejs",
+    "crud"
+  ],
+  "author": "Muhammad Hilal",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
